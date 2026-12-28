@@ -6,6 +6,7 @@ Mais de 9 anos em operações técnicas e digitais. Hoje desenvolvo **sistemas, 
 
 🟢 **Aberto a vagas PJ ou CLT (remoto) e a projetos.**
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-diegocabral.netlify.app-d8a839?style=for-the-badge&labelColor=1a1c1f)](https://diegocabral.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Falar_sobre_vaga-d8a839?style=for-the-badge&labelColor=1a1c1f)](https://www.linkedin.com/in/diegocabral-tech/)
 [![E-mail](https://img.shields.io/badge/E--mail-Tenho_um_projeto-d8a839?style=for-the-badge&labelColor=1a1c1f)](mailto:diegocardosocabral@gmail.com)
 
